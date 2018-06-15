@@ -13,9 +13,12 @@ color on = color(84, 145, 158);
 int[] values = { Arduino.LOW, Arduino.LOW, Arduino.LOW, Arduino.LOW, //MAKING AN ARRAY
   Arduino.LOW, Arduino.LOW, Arduino.LOW, Arduino.LOW, Arduino.LOW, 
   Arduino.LOW, Arduino.LOW, Arduino.LOW, Arduino.LOW, Arduino.LOW };
+
 String[] appliances= { "FAN", "BULB", "AC", "COOLER", "TUBELIGHT", "MOTOR", "MIXER", "TV", "IRON", "MICROWAVE", "GRINDER", "FRIDGE" };
+
 int k, l, m, n, pin, i; 
-void setup() {
+void setup() 
+{
   size(displayWidth, displayHeight); //size of display
 
   //  println(Arduino.list());
