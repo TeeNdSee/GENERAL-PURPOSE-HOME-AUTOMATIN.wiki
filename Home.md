@@ -1,5 +1,6 @@
 ## ### # Welcome to the GENERAL-PURPOSE-HOME-AUTOMATION wiki!
 HERE IS THE OUR FIRST CODE
+
 import processing.serial.*;
 
 import cc.arduino.*;
